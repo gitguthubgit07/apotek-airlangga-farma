@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apotek Airlangga Farma | Sistem Informasi Apotek Berbasis Web</title>
+    <meta
+      name="description"
+      content="Sistem Informasi Apotek Airlangga Farma berbasis web dengan katalog obat, verifikasi resep dokter oleh Apoteker, kasir POS FEFO, manajemen gudang PBF, dan laporan manajerial."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://apotek-airlangga-farma.vercel.app/" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content="Apotek Airlangga Farma" />
+    <meta property="og:title" content="Apotek Airlangga Farma | Sistem Informasi Apotek Berbasis Web" />
+    <meta
+      property="og:description"
+      content="Pesan obat aman dengan pengendalian kedaluwarsa FEFO, verifikasi resep Apoteker, kasir POS, dan manajemen stok gudang PBF."
+    />
+    <meta property="og:url" content="https://apotek-airlangga-farma.vercel.app/" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Apotek Airlangga Farma | Sistem Informasi Apotek Berbasis Web" />
+    <meta
+      name="twitter:description"
+      content="Sistem Informasi Apotek modern dengan FEFO, verifikasi resep Apoteker, kasir POS, dan laporan manajerial."
+    />
+
+    <!-- Typography: Plus Jakarta Sans + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org Structured Data: Pharmacy (LocalBusiness), Organization & WebApplication -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Pharmacy",
+            "@id": "https://apotek-airlangga-farma.vercel.app/#pharmacy",
+            "name": "Apotek Airlangga Farma",
+            "telephone": "+62-31-5028814",
+            "priceRange": "Rp",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Jl. Dharmawangsa No. 48, Gubeng",
+              "addressLocality": "Surabaya",
+              "addressRegion": "Jawa Timur",
+              "postalCode": "60286",
+              "addressCountry": "ID"
+            },
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday",
+                  "Saturday",
+                  "Sunday"
+                ],
+                "opens": "07:00",
+                "closes": "22:00"
+              }
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://apotek-airlangga-farma.vercel.app/#organization",
+            "name": "Apotek Airlangga Farma",
+            "url": "https://apotek-airlangga-farma.vercel.app/"
+          },
+          {
+            "@type": "WebApplication",
+            "name": "Sistem Informasi Apotek Airlangga Farma",
+            "applicationCategory": "HealthApplication",
+            "operatingSystem": "All",
+            "inLanguage": "id-ID",
+            "description": "Sistem Informasi Apotek Berbasis Web dengan algoritma FEFO, verifikasi resep Apoteker, Kasir POS, Manajemen Gudang PBF, dan Laporan Manajerial."
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

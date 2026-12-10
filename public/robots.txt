@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://apotek-airlangga-farma.vercel.app/sitemap.xml
