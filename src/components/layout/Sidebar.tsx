@@ -156,17 +156,11 @@ export const Sidebar: React.FC<{ children: React.ReactNode }> = ({ children }) =
           onClick={() => switchRole('pelanggan')}
           className="flex items-center gap-2.5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F766E] rounded-md"
         >
-          <span
-            className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#0F766E] text-white shrink-0"
-            aria-hidden="true"
-          >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-              <path
-                d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6V4z"
-                fill="currentColor"
-              />
-            </svg>
-          </span>
+          <img
+            src="/logo.png"
+            alt="Logo Apotek Airlangga Farma"
+            className="h-9 w-9 object-contain shrink-0"
+          />
           <span className="text-[15px] font-bold tracking-tight text-slate-900 whitespace-nowrap">
             Airlangga Farma
           </span>
